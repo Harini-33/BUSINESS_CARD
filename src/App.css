@@ -1,0 +1,37 @@
+body {
+  background-color: #23252c;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.card {
+  background-color: #1a1b21;
+  width: 350px;
+  margin: 50px auto;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.info {
+  text-align: center;
+}
+
+.info h1 {
+  margin-bottom: 5px;
+}
+
+.info h3 {
+  color: #f3bf99;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.section {
+  margin-top: 25px;
+}
